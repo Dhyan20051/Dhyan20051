@@ -16,7 +16,7 @@ Final-year **Electronics & Computer Engineering** student at REVA University, Be
 ## Connect with me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/dhyan02/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/dhyan-a-11b777298/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"></a>
   <a href="mailto:dhyan20051@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email"></a>
 </p>
 
